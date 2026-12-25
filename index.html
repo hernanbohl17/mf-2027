@@ -124,38 +124,38 @@
 const g=40990, yo=2556, tec=19933, zap=6000, reg=15633, car=25737, les=14751, tik=14000;
 const TARJ_ENE_FEB=[["Gym",g,"ST_1"],["Teclado",tec,"MP"],["Zapatillas",zap,"ST_1"],["Yogurtera",yo,"ST_3"],["Regalo Angi",reg,"ST_1"],["Cargador Xiaomi",car,"MP"],["Lesedifesa",les,"ST_1 · la paga Angi"],["Tikal",tik,"ST_1 · la paga Angi"]];
 const BASE = {
-  version: "2026-12-25",
+  version: "2026-12-25b",
   dolar: 1630, puchito: 80000, fondoIngresos: 0.6, angiUSD: "Además Angi te debe 295 USD (75 de marzo + 220 de abril).",
   invertidoPrevio: {},
   meses: [
     {k:"2026-12",n:"Diciembre",a:2026,inicio:346736,total:304946,gastos:740,comida:81050,depto:0,inv:0,usd:250,hecho:250,manu:0,arq:0,prex:420,
       pagos:[], angi:[], nota:"Gastos y comida: lo que te queda del mes. Los 250 USD ya están comprados. Cobrás $40.000 de impresión 3D (ya está en el plan)."},
-    {k:"2027-01",n:"Enero",a:2027,sueldo:1400000,total:236337,gastos:180000,comida:360000,depto:750000,inv:19000,usd:152,manu:100,arq:27,prex:445,nota:"Comprás 152 USD: 30 para tu colchón + 122 para el fondo mudanza.",
+    {k:"2027-01",n:"Enero",a:2027,sueldo:1400000,total:80000,gastos:180000,comida:360000,depto:750000,inv:25937,usd:232,manu:100,arq:27,prex:525,nota:"Comprás 232 USD: 50 para tu colchón + 182 para el fondo mudanza.",
       pagos:[...TARJ_ENE_FEB],
       angi:[["Su parte de comida",180000],["Lesedifesa",les],["Tikal",tik]]},
-    {k:"2027-02",n:"Febrero",a:2027,sueldo:1400000,total:216628,gastos:180000,comida:360000,depto:750000,inv:0,usd:122,manu:100,arq:27,prex:440,nota:"Comprás 122 USD para el fondo mudanza.",
+    {k:"2027-02",n:"Febrero",a:2027,sueldo:1400000,total:80000,gastos:180000,comida:360000,depto:750000,inv:24301,usd:95,manu:100,arq:27,prex:493,nota:"Comprás 95 USD: 40 para tu colchón + 55 para el fondo mudanza.",
       pagos:[...TARJ_ENE_FEB],
       angi:[["Su parte de comida",180000],["Lesedifesa",les],["Tikal",tik]]},
-    {k:"2027-03",n:"Marzo",a:2027,sueldo:1400000,total:95146,gastos:180000,comida:360000,depto:750000,inv:108000,usd:140,manu:125,arq:27,prex:428,
+    {k:"2027-03",n:"Marzo",a:2027,sueldo:1400000,total:80000,gastos:180000,comida:360000,depto:750000,inv:1188,usd:131,manu:125,arq:27,prex:472,
       pagos:[["Gym",g,"ST_1"],["Zapatillas",zap,"ST_1"],["Yogurtera",yo,"ST_3"],["Cargador Xiaomi",car,"MP"]],
-      angi:[["Su parte de comida",180000]], nota:"Comprás 140 USD: 30 colchón + 110 fondo mudanza (juntás 354). Última cuota de Manu: notebook pagada."},
-    {k:"2027-04",n:"Abril",a:2027,sueldo:1400000,total:204800,gastos:180000,comida:360000,depto:560000,inv:60000,usd:160,manu:0,arq:27,prex:207,
+      angi:[["Su parte de comida",180000]], nota:"Comprás 131 USD: 30 colchón + 101 fondo mudanza (juntás 338). Última cuota de Manu: notebook pagada."},
+    {k:"2027-04",n:"Abril",a:2027,sueldo:1400000,total:80000,gastos:180000,comida:360000,depto:560000,inv:60000,usd:160,manu:0,arq:27,prex:267,
       pagos:[["Gym",g,"ST_1"],["Zapatillas",zap,"ST_1"],["Yogurtera",yo,"ST_3"]],
-      angi:[["Su parte de comida",180000]], nota:"Mudanza: usás los 354 USD del fondo para entrar al depto nuevo. El alquiler pasa a ~$560.000."},
-    {k:"2027-05",n:"Mayo",a:2027,sueldo:1400000,total:314455,gastos:180000,comida:360000,depto:560000,inv:60000,usd:160,manu:0,arq:27,prex:340,
+      angi:[["Su parte de comida",180000]], nota:"Mudanza: usás los 338 USD del fondo + $109.654 en pesos para entrar al depto nuevo. El alquiler pasa a ~$560.000."},
+    {k:"2027-05",n:"Mayo",a:2027,sueldo:1400000,total:189655,gastos:180000,comida:360000,depto:560000,inv:60000,usd:160,manu:0,arq:27,prex:400,
       pagos:[["Gym",g,"ST_1"],["Zapatillas",zap,"ST_1"],["Yogurtera",yo,"ST_3"]],
       angi:[["Su parte de comida",180000]]},
-    {k:"2027-06",n:"Junio",a:2027,sueldo:2100000,total:283259,gastos:180000,comida:360000,depto:560000,inv:100000,usd:655,manu:0,arq:27,prex:968,
+    {k:"2027-06",n:"Junio",a:2027,sueldo:2100000,total:158459,gastos:180000,comida:360000,depto:560000,inv:100000,usd:655,manu:0,arq:27,prex:1028,
       pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]],
       angi:[["Su parte de comida",180000]], nota:"Mes de aguinaldo."},
-    {k:"2027-07",n:"Julio",a:2027,sueldo:1400000,total:301114,gastos:180000,comida:360000,depto:560000,inv:60000,usd:220,manu:0,arq:27,prex:1161,
+    {k:"2027-07",n:"Julio",a:2027,sueldo:1400000,total:176314,gastos:180000,comida:360000,depto:560000,inv:60000,usd:220,manu:0,arq:27,prex:1221,
       pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]], angi:[["Su parte de comida",180000]]},
-    {k:"2027-08",n:"Agosto",a:2027,sueldo:1400000,total:286368,gastos:180000,comida:360000,depto:560000,inv:60000,usd:240,manu:0,arq:27,prex:1374,
+    {k:"2027-08",n:"Agosto",a:2027,sueldo:1400000,total:161568,gastos:180000,comida:360000,depto:560000,inv:60000,usd:240,manu:0,arq:27,prex:1434,
       pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]], angi:[["Su parte de comida",180000]]},
-    {k:"2027-09",n:"Septiembre",a:2027,sueldo:1400000,total:271623,gastos:180000,comida:360000,depto:560000,inv:60000,usd:240,manu:0,arq:27,prex:1587,
+    {k:"2027-09",n:"Septiembre",a:2027,sueldo:1400000,total:146823,gastos:180000,comida:360000,depto:560000,inv:60000,usd:240,manu:0,arq:27,prex:1647,
       pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]], angi:[["Su parte de comida",180000]]},
-    {k:"2027-10",n:"Octubre",a:2027,sueldo:1400000,total:262877,gastos:180000,comida:360000,depto:560000,inv:54000,usd:240,manu:0,arq:27,prex:1800,
-      pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]], angi:[["Su parte de comida",180000]], nota:"Meta: 1.800 USD en Prex."}
+    {k:"2027-10",n:"Octubre",a:2027,sueldo:1400000,total:138077,gastos:180000,comida:360000,depto:560000,inv:54000,usd:240,manu:0,arq:27,prex:1860,
+      pagos:[["Gym",g,"ST_1"],["Yogurtera",yo,"ST_3"]], angi:[["Su parte de comida",180000]], nota:"Meta: 1.860 USD en Prex."}
   ]
 };
 /* ======================================================================== */
